@@ -1,0 +1,6 @@
+Flask
+openai
+reportlab
+Pillow
+requests
+gunicorn
